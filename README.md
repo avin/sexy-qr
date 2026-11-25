@@ -2,7 +2,9 @@
 
 Sexy SVG QR-code generator
 
-[ >> [Online demo](https://avin.github.io/sexy-qr) << ]
+[Online demo](https://avin.github.io/sexy-qr)
+
+Use [the online builder](https://avin.github.io/svg-qr-builder/) based on this library.
 
 ## Install
 
@@ -30,9 +32,9 @@ npm install sexy-qr
 
 #### Methods:
 
-| Method        | Values              | Description             |
-| ------------- | ------------------- | ----------------------- |
-| `emptyCenter` | (emptySize: number) | Remove points in center |
+| Method        | Values                                      | Description             |
+| ------------- | ------------------------------------------- | ----------------------- |
+| `emptyCenter` | (emptySize: number, emptySizeHeight?: number) | Remove points in center |
 
 ### `QRSvg`
 
