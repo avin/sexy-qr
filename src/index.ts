@@ -1,5 +1,5 @@
-export { QRCode } from './QRCode';
-export { QRSvg } from './QRSvg';
+export { QRCode } from './QRCode.js';
+export { QRSvg } from './QRSvg.js';
 export type {
   CornerBlockPart,
   CornerBlockPosition,
@@ -7,5 +7,5 @@ export type {
   CornerContour,
   CornerPosition,
   QRSvgOptions,
-} from './QRSvg';
-export { QRSvgPresets } from './QRSvgPresets';
+} from './QRSvg.js';
+export { QRSvgPresets } from './QRSvgPresets.js';

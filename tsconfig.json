@@ -22,5 +22,8 @@
     "test",
     "vitest.config.ts",
     "vite.config.ts"
+  ],
+  "exclude": [
+    "test/types"
   ]
 }

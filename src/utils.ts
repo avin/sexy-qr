@@ -37,9 +37,4 @@ export const contour = [
   ],
 ];
 
-export const getUTF8Length = (content) => {
-  const result = encodeURI(content)
-    .toString()
-    .replace(/%[0-9a-fA-F]{2}/g, 'a');
-  return result.length + (result.length !== content ? 3 : 0);
-};
+export const encodeUTF8 = (content: string) => new TextEncoder().encode(content);

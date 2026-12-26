@@ -1,5 +1,5 @@
-import { getProp, round, neighborOffsets, contour } from './utils';
-import { QRCode } from './QRCode';
+import { getProp, round, neighborOffsets, contour } from './utils.js';
+import { QRCode } from './QRCode.js';
 
 export type CornerPosition = 'topLeft' | 'topRight' | 'bottomRight' | 'bottomLeft';
 export type CornerContour = 'outer' | 'inner';

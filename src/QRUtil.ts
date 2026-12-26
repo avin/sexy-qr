@@ -1,7 +1,7 @@
-import { QRMaskPattern } from './QRMaskPattern';
-import { QRPolynomial } from './QRPolynomial';
-import { QRMode } from './QRMode';
-import * as QRMath from './QRMath';
+import { QRMaskPattern } from './QRMaskPattern.js';
+import { QRPolynomial } from './QRPolynomial.js';
+import { QRMode } from './QRMode.js';
+import * as QRMath from './QRMath.js';
 
 export const PATTERN_POSITION_TABLE = [
   [],

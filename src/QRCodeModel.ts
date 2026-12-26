@@ -1,8 +1,8 @@
-import { QR8bitByte } from './QR8bitByte';
-import { QRRSBlock } from './QRRSBlock';
-import { QRBitBuffer } from './QRBitBuffer';
-import { QRPolynomial } from './QRPolynomial';
-import * as QRUtil from './QRUtil';
+import { QR8bitByte } from './QR8bitByte.js';
+import { QRRSBlock } from './QRRSBlock.js';
+import { QRBitBuffer } from './QRBitBuffer.js';
+import { QRPolynomial } from './QRPolynomial.js';
+import * as QRUtil from './QRUtil.js';
 
 const PAD0 = 0xec;
 const PAD1 = 0x11;

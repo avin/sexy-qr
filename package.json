@@ -27,9 +27,14 @@
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
     },
     "./package.json": "./package.json"
   },
@@ -40,8 +45,9 @@
     "build:lib": "vite build",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
+    "test:types": "tsc -p test/types/tsconfig.node16.json && tsc -p test/types/tsconfig.nodenext.json && tsc -p test/types/tsconfig.bundler.json",
     "test:watch": "vitest",
-    "prepublishOnly": "npm run build:lib"
+    "prepublishOnly": "npm run build:lib && npm test && npm run test:types"
   },
   "workspaces": [
     "demo"
@@ -52,6 +58,7 @@
   "devDependencies": {
     "@types/node": "^22.10.2",
     "@typescript/typescript6": "^6.0.2",
+    "jsqr": "^1.4.0",
     "typescript": "^7.0.2",
     "vite": "^8.1.5",
     "vite-plugin-dts": "^5.0.3",

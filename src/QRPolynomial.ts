@@ -1,4 +1,4 @@
-import * as QRMath from './QRMath';
+import * as QRMath from './QRMath.js';
 
 export class QRPolynomial {
   num: number[];

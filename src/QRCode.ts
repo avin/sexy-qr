@@ -1,7 +1,7 @@
-import { QRCodeModel } from './QRCodeModel';
-import { QRErrorCorrectLevel } from './QRErrorCorrectLevel';
-import { QRCodeLimitLength } from './QRCodeLimitLength';
-import { getUTF8Length } from './utils';
+import { QRCodeModel } from './QRCodeModel.js';
+import { QRErrorCorrectLevel } from './QRErrorCorrectLevel.js';
+import { QRCodeLimitLength } from './QRCodeLimitLength.js';
+import { encodeUTF8 } from './utils.js';
 
 type QRCodeOptions = {
   ecl: 'L' | 'M' | 'Q' | 'H';
@@ -44,7 +44,7 @@ export class QRCode {
   }
 
   private getTypeNumber(content, ecl) {
-    const length = getUTF8Length(content);
+    const length = encodeUTF8(content).length;
 
     let type = 1;
     let limit = 0;
